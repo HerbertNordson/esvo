@@ -1,0 +1,83 @@
+import Link from "next/link";
+
+export default function Hero() {
+  return (
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white to-purple-50 pt-20 md:pt-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+          {/* Left Section - Text Content */}
+          <div className="space-y-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full text-sm font-medium">
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Comunicação que Transforma
+            </div>
+
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+              Olá! Sou <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">Jessica</span>
+              <br />
+              Alves Borges
+            </h1>
+
+            <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
+              CEO da ESVO - Esvoaçar. Jornalista, redatora e designer em formação com mais de 10 anos de experiência em comunicação estratégica.
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Link
+                href="#portfolio"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full font-medium hover:opacity-90 transition-opacity"
+              >
+                Ver Portfólio
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </Link>
+              <Link
+                href="#contato"
+                className="inline-flex items-center justify-center px-6 py-3 bg-white border-2 border-gray-200 text-gray-700 rounded-full font-medium hover:border-purple-500 hover:text-purple-600 transition-colors"
+              >
+                Entrar em Contato
+              </Link>
+            </div>
+
+            <div className="flex items-center gap-4 pt-4">
+              <div className="flex -space-x-2">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500"></div>
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-orange-400 to-yellow-400"></div>
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-pink-400 to-red-400"></div>
+              </div>
+              <div className="text-sm text-gray-600">
+                <p className="font-semibold">+50 projetos realizados</p>
+                <p>Clientes satisfeitos</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Section - Image */}
+          <div className="relative">
+            <div className="relative rounded-3xl overflow-hidden border-4 border-white shadow-2xl">
+              <div className="aspect-[3/4] bg-gradient-to-br from-orange-400 to-orange-500 flex items-center justify-center">
+                <div className="w-full h-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center">
+                  <div className="text-center text-white">
+                    <div className="w-32 h-32 mx-auto mb-4 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
+                      <svg className="w-16 h-16" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute bottom-4 right-4 bg-gradient-to-r from-orange-400 to-yellow-400 text-white px-4 py-2 rounded-xl shadow-lg">
+                <div className="text-2xl font-bold">10+</div>
+                <div className="text-xs">Anos de Experiência</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
